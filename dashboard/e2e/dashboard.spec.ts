@@ -250,7 +250,7 @@ test("navigation links and keyboard-accessible controls @mobile", async ({ page 
     await expect(page).toHaveURL(new RegExp(`#${id}$`));
     await expect(page.locator(`#${id} h2`)).toBeInViewport();
   }
-  await expect(page.getByRole("link", { name: "GitHub", exact: true })).toHaveAttribute("href", "https://github.com/Eliot-2006/engine-rul");
+  await expect(page.getByRole("link", { name: "GitHub", exact: true })).toHaveAttribute("href", "https://github.com/eliotboda/engine-rul");
 
   // radio groups: one tab stop, arrow keys move and select
   const group = page.getByRole("radiogroup", { name: "Metric" });

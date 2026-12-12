@@ -155,9 +155,9 @@ def test_dashboard_protocols_match_the_frontend():
 def test_pages_base_path_matches_repository_name():
     vite = (ROOT / "dashboard" / "vite.config.ts").read_text()
     readme = (ROOT / "README.md").read_text()
-    repo = re.search(r"github\.com/Eliot-2006/([\w-]+)", readme).group(1)
+    repo = re.search(r"github\.com/eliotboda/([\w-]+)", readme).group(1)
     assert f'"/{repo}/"' in vite
-    assert f"https://eliot-2006.github.io/{repo}/" in readme
+    assert f"https://eliotboda.github.io/{repo}/" in readme
 
 
 def test_readme_generated_blocks_are_current():

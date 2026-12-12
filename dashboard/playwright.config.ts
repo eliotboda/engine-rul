@@ -3,7 +3,7 @@ import { defineConfig, devices } from "@playwright/test";
 // Browser tests run against the production build (`npm run build`) served by `vite preview` under
 // the same /engine-rul/ base path as GitHub Pages. Chromium only: desktop for everything, a
 // 375-px touch phone for the tests tagged @mobile.
-// E2E_BASE_URL=https://eliot-2006.github.io/engine-rul/ runs the same tests against the deployed site.
+// E2E_BASE_URL=https://eliotboda.github.io/engine-rul/ runs the same tests against the deployed site.
 const PORT = 4173;
 const remote = process.env.E2E_BASE_URL;
 export default defineConfig({

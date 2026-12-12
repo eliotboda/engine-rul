@@ -54,7 +54,7 @@ links, the skip link, arrow-key radio groups and accessible names; reduced motio
 for a missing file (HTTP 404), a file with the wrong protocol and malformed core data. Tests tagged
 `@mobile` also run on a 375-px touch viewport.
 
-After a deployment, `E2E_BASE_URL=https://eliot-2006.github.io/engine-rul/ npm run e2e` runs the same tests
+After a deployment, `E2E_BASE_URL=https://eliotboda.github.io/engine-rul/ npm run e2e` runs the same tests
 against the live site (they read expected values from the local `dist/data/`, so build from the same commit).
 
 ## Deployment

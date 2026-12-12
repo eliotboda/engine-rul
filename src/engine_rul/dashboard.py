@@ -549,7 +549,7 @@ def export_dashboard(
         "protocol": "meta",
         "schema_version": SCHEMA_VERSION,
         "project": "EngineRUL",
-        "repository": "https://github.com/Eliot-2006/engine-rul",
+        "repository": "https://github.com/eliotboda/engine-rul",
         "families": family_meta(),
         "protocols": {name[:-5]: p["title"] for name, p in files.items()},
         "official_test_evaluated_at": s["evaluated_at"],

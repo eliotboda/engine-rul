@@ -2,9 +2,9 @@
 
 Predicting how many cycles a turbofan engine has left before failure, from the history of its sensors. EngineRUL compares two naive baselines, Ridge regression, gradient boosting and a PyTorch LSTM on NASA's C-MAPSS FD001 benchmark under one leakage-safe protocol, evaluates the frozen models **once** on the official test set, and then stress-tests the result with validation-only nested cross-validation, ablations and conformal prediction intervals.
 
-**[Interactive results dashboard](https://eliot-2006.github.io/engine-rul/)** · [Phase 1 report](reports/report.md) · [Phase 2 report](reports/phase2_report.md) · [Methods](docs/phase2.md)
+**[Interactive results dashboard](https://eliotboda.github.io/engine-rul/)** · [Phase 1 report](reports/report.md) · [Phase 2 report](reports/phase2_report.md) · [Methods](docs/phase2.md)
 
-[![ci](https://github.com/Eliot-2006/engine-rul/actions/workflows/ci.yml/badge.svg)](https://github.com/Eliot-2006/engine-rul/actions/workflows/ci.yml) [![pages](https://github.com/Eliot-2006/engine-rul/actions/workflows/pages.yml/badge.svg)](https://github.com/Eliot-2006/engine-rul/actions/workflows/pages.yml)
+[![ci](https://github.com/eliotboda/engine-rul/actions/workflows/ci.yml/badge.svg)](https://github.com/eliotboda/engine-rul/actions/workflows/ci.yml) [![pages](https://github.com/eliotboda/engine-rul/actions/workflows/pages.yml/badge.svg)](https://github.com/eliotboda/engine-rul/actions/workflows/pages.yml)
 
 **Stack:** Python · PyTorch · scikit-learn · pandas · NumPy · MLflow · pytest · TypeScript · Vite · Observable Plot · Playwright · GitHub Actions / Pages
 
@@ -139,14 +139,14 @@ Pooled RMSE is computed over all held-out predictions; the fold mean averages th
 
 ## Interactive dashboard
 
-**[eliot-2006.github.io/engine-rul](https://eliot-2006.github.io/engine-rul/)** is a static page (no backend) built from the committed result files. Every section is labelled *Official test* or *Validation only*. Visitors can:
+**[eliotboda.github.io/engine-rul](https://eliotboda.github.io/engine-rul/)** is a static page (no backend) built from the committed result files. Every section is labelled *Official test* or *Validation only*. Visitors can:
 
 - switch the model comparison between RMSE, MAE and NASA score, and show or hide models;
 - pick any of the 100 test engines, or click its point on the scatter plot, to see every model's prediction and error;
 - follow the frozen models' predictions over the full life of each validation engine;
 - browse nested-CV folds by cut-point strategy, the ablation effects per model, conformal coverage by method and level, and inference latency by batch size.
 
-[![Dashboard overview: the prediction pipeline, headline result cards and the official-test and validation-only protocol labels](reports/figures/readme/dashboard.png)](https://eliot-2006.github.io/engine-rul/)
+[![Dashboard overview: the prediction pipeline, headline result cards and the official-test and validation-only protocol labels](reports/figures/readme/dashboard.png)](https://eliotboda.github.io/engine-rul/)
 
 ## Quick start
 
